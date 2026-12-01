@@ -1,4 +1,4 @@
-# smatpren-web
+# smatpren-web.
 
 Aplikasi web akun SmartFren prabayar: login OTP, cek pulsa dan paket, lalu checkout dengan QRIS atau potong pulsa.
 
